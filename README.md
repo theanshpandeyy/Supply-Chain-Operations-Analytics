@@ -47,6 +47,8 @@ Analyzed a simulated 2025 supply chain dataset to evaluate sales, inventory, pro
 - Procurement spend and fulfilment analysis.
 - Supplier comparison, product shortfalls and route analysis.
 
+**[View / Download Supply Chain 360 Dashboard (PDF)](https://github.com/theanshpandeyy/Supply-Chain-Operations-Analytics/blob/main/Supply_Chain_Dashbaord.pdf)**
+
 ## Project Outcomes
 
 - Inspected and prepared **13 CSV source files**, selecting **10 relational tables** for analysis.
